@@ -1,0 +1,1350 @@
+<!DOCTYPE html><html lang="es" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feliz Cumpleaños, Marilyn</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'light-primary': 'var(--t-primary)',
+        'light-on-primary': 'var(--t-on-primary)',
+        'light-primary-container': 'var(--t-primary-container)',
+        'light-on-primary-container': 'var(--t-on-primary-container)',
+        'light-secondary': 'var(--t-secondary)',
+        'light-on-secondary': 'var(--t-on-secondary)',
+        'light-secondary-container': 'var(--t-secondary-container)',
+        'light-on-secondary-container': 'var(--t-on-secondary-container)',
+        'light-tertiary': '#005832',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#1C7246',
+        'light-on-tertiary-container': '#A0F4BC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': 'var(--t-background)',
+        'light-on-background': 'var(--t-on-background)',
+        'light-surface': 'var(--t-surface)',
+        'light-surface-dim': 'var(--t-surface-dim)',
+        'light-surface-bright': 'var(--t-surface-bright)',
+        'light-surface-container-lowest': 'var(--t-surface-container-lowest)',
+        'light-surface-container-low': 'var(--t-surface-container-low)',
+        'light-surface-container': 'var(--t-surface-container)',
+        'light-surface-container-high': 'var(--t-surface-container-high)',
+        'light-surface-container-highest': 'var(--t-surface-container-highest)',
+        'light-on-surface': 'var(--t-on-surface)',
+        'light-surface-variant': 'var(--t-surface-variant)',
+        'light-on-surface-variant': 'var(--t-on-surface-variant)',
+        'light-outline': 'var(--t-outline)',
+        'light-outline-variant': 'var(--t-outline-variant)',
+        'light-inverse-surface': '#372E2E',
+        'light-inverse-on-surface': '#FEEDED',
+        'light-inverse-primary': '#FFB2B7',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B7',
+        'dark-on-primary': '#5C1721',
+        'dark-primary-container': '#9E4A52',
+        'dark-on-primary-container': '#FFD9DA',
+        'dark-secondary': '#F0B9BB',
+        'dark-on-secondary': '#492629',
+        'dark-secondary-container': '#663E41',
+        'dark-on-secondary-container': '#E0ABAD',
+        'dark-tertiary': '#86D8A3',
+        'dark-on-tertiary': '#00391E',
+        'dark-tertiary-container': '#1C7246',
+        'dark-on-tertiary-container': '#A0F4BC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191112',
+        'dark-on-background': '#EFDFDF',
+        'dark-surface': '#191112',
+        'dark-surface-dim': '#191112',
+        'dark-surface-bright': '#413737',
+        'dark-surface-container-lowest': '#140C0D',
+        'dark-surface-container-low': '#221A1A',
+        'dark-surface-container': '#261E1E',
+        'dark-surface-container-high': '#312828',
+        'dark-surface-container-highest': '#3C3233',
+        'dark-on-surface': '#EFDFDF',
+        'dark-surface-variant': '#544243',
+        'dark-on-surface-variant': '#DAC1C1',
+        'dark-outline': '#A28B8C',
+        'dark-outline-variant': '#544243',
+        'dark-inverse-surface': '#EFDFDF',
+        'dark-inverse-on-surface': '#372E2E',
+        'dark-inverse-primary': '#97444C',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"EB Garamond"', 'sans-serif'],
+        'headline': ['"EB Garamond"', 'sans-serif'],
+        'title': ['"EB Garamond"', 'sans-serif'],
+        'body': ['"Lato"', 'sans-serif'],
+        'label': ['"Lato"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['64px', { lineHeight: '70px', letterSpacing: '-0.75px', fontWeight: '500' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '500' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+        'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['22px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-lg': ['18px', { lineHeight: '30px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.25px', fontWeight: '700' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+      },
+      transitionDuration: {
+        'state-change': '180ms',
+        'surface-enter': '350ms',
+        'surface-exit': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&amp;family=Lato:wght@400;700&amp;family=Red+Hat+Mono:wght@400&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+
+    /* ===== Decoraciones y animaciones ===== */
+    #hearts-bg { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+    #fx-layer { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 60; }
+    main, header, footer { position: relative; z-index: 1; }
+
+    .bg-heart {
+      position: absolute; bottom: -60px; line-height: 1; user-select: none;
+      animation: heartRise linear infinite; will-change: transform, opacity;
+    }
+    @keyframes heartRise {
+      0%   { transform: translateY(0) translateX(0) rotate(-8deg) scale(.9); opacity: 0; }
+      10%  { opacity: var(--o, .35); }
+      50%  { transform: translateY(-55vh) translateX(var(--sway, 20px)) rotate(8deg) scale(1.05); }
+      90%  { opacity: var(--o, .35); }
+      100% { transform: translateY(-115vh) translateX(calc(var(--sway, 20px) * -1)) rotate(-6deg) scale(1); opacity: 0; }
+    }
+
+    .fall-piece { position: absolute; top: -30px; line-height: 1; animation: fallDown ease-in forwards; }
+    @keyframes fallDown {
+      0%   { transform: translateY(0) rotate(0deg); opacity: 0; }
+      10%  { opacity: 1; }
+      100% { transform: translateY(105vh) translateX(var(--drift, 40px)) rotate(var(--spin, 360deg)); opacity: .9; }
+    }
+
+    .click-heart { position: fixed; line-height: 1; pointer-events: none; animation: clickPop 1.1s ease-out forwards; }
+    @keyframes clickPop {
+      0%   { transform: translate(-50%, -50%) scale(.3); opacity: 1; }
+      100% { transform: translate(calc(-50% + var(--dx, 0px)), calc(-50% - 90px)) scale(1.2) rotate(var(--rot, 0deg)); opacity: 0; }
+    }
+
+    .beat { display: inline-block; animation: heartbeat 1.6s ease-in-out infinite; }
+    @keyframes heartbeat {
+      0%, 100% { transform: scale(1); }
+      15% { transform: scale(1.22); }
+      30% { transform: scale(1); }
+      45% { transform: scale(1.14); }
+      60% { transform: scale(1); }
+    }
+
+    .title-shimmer {
+      background: linear-gradient(100deg, var(--wine) 0%, var(--wine-soft) 30%, var(--accent) 50%, var(--wine-soft) 70%, var(--wine) 100%);
+      background-size: 220% auto;
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent; color: transparent;
+      animation: shimmer 6s linear infinite;
+    }
+    @keyframes shimmer { to { background-position: -220% center; } }
+
+    .sparkle { position: absolute; color: #D9A441; animation: twinkle 2.6s ease-in-out infinite; pointer-events: none; }
+    @keyframes twinkle {
+      0%, 100% { transform: scale(.4) rotate(0deg); opacity: 0; }
+      50% { transform: scale(1) rotate(45deg); opacity: .9; }
+    }
+
+    .divider-hearts { display: flex; align-items: center; justify-content: center; gap: 14px; color: #C2727A; }
+    .divider-hearts::before, .divider-hearts::after {
+      content: ""; height: 1px; width: 70px;
+      background: linear-gradient(to right, transparent, var(--line));
+    }
+    .divider-hearts::after { transform: scaleX(-1); }
+    .divider-hearts span:nth-child(2) { animation-delay: .25s; }
+    .divider-hearts span:nth-child(3) { animation-delay: .5s; }
+
+    .reveal { opacity: 0; transform: translateY(28px); transition: opacity .9s ease, transform .9s ease; }
+    .reveal.is-visible { opacity: 1; transform: none; }
+
+    [data-carousel-slide] { transition: transform .35s ease, box-shadow .35s ease; }
+    [data-carousel-slide]:not([hidden]) { animation: slideIn .6s ease both; }
+    [data-carousel-slide]:hover { transform: translateY(-6px) rotate(-.6deg); box-shadow: 0 14px 30px -12px rgba(128, 51, 59, .35); }
+    @keyframes slideIn { from { opacity: 0; transform: translateY(14px) scale(.98); } to { opacity: 1; transform: none; } }
+
+    #foto img { transition: transform .6s ease; }
+    #foto img:hover { transform: scale(1.03) rotate(-1deg); }
+
+    @media (prefers-reduced-motion: reduce) {
+      .bg-heart, .fall-piece, .beat, .title-shimmer, .sparkle { animation: none !important; }
+      .reveal { opacity: 1; transform: none; transition: none; }
+    }
+
+    /* ===== Responsivo ===== */
+    html, body { max-width: 100%; overflow-x: clip; }
+    html { overflow-y: auto; height: auto; }
+    body { height: auto; overflow-y: visible; }
+    img { max-width: 100%; height: auto; }
+    #inicio h1, h2 { overflow-wrap: anywhere; }
+    @media (max-width: 639px) {
+      .divider-hearts::before, .divider-hearts::after { width: 36px; }
+      .bg-heart { font-size: 14px !important; }
+      #hearts-bg .bg-heart:nth-child(n+9) { display: none; }
+      [data-carousel-slide]:hover { transform: none; }
+      #foto img:hover { transform: none; }
+    }
+    @media (hover: none) {
+      [data-carousel-slide]:hover { transform: none; box-shadow: none; }
+    }
+    @supports (padding: max(0px)) {
+      body > div > header > div, body > div > footer > div { padding-left: max(24px, env(safe-area-inset-left)); padding-right: max(24px, env(safe-area-inset-right)); }
+    }
+
+    /* Reproductor: controles centrados arriba y progreso debajo */
+    #musica .music-player { max-width: 520px; margin-inline: auto; }
+    #musica .music-player-controls { min-height: 68px; }
+    #musica .music-player-skip { flex: 0 0 auto; }
+    #musica .music-player-play { flex: 0 0 auto; }
+    #musica .music-player-seek { position: relative; }
+    #musica .music-player-progress {
+      position: relative;
+      min-width: 0;
+      transition: width .12s linear;
+    }
+    #musica .music-player-progress::after {
+      content: "";
+      position: absolute;
+      right: -7px;
+      top: 50%;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: var(--wine);
+      border: 2px solid #FFF8F7;
+      box-shadow: 0 1px 4px rgba(34, 26, 26, .18);
+      transform: translateY(-50%);
+    }
+    #musica .music-player button:focus-visible {
+      outline: 2px solid var(--wine);
+      outline-offset: 4px;
+    }
+
+    #download-modal { z-index: 100; }
+    #download-modal:not([hidden]) { animation: fadeIn .25s ease both; }
+    #download-modal:not([hidden]) .modal-box { animation: slideIn .35s ease both; }
+    @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    @media (max-width: 420px) {
+      #musica .music-player { padding: 18px; }
+      #musica .music-player-controls { gap: 22px; }
+    }
+
+
+    /* ===== Blanco con detalles rosas y vino ===== */
+    :root { --wave: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 40' preserveAspectRatio='none'%3E%3Crect x='0' y='11.0' width='3' height='18.0' rx='1.5'/%3E%3Crect x='5' y='14.0' width='3' height='12.0' rx='1.5'/%3E%3Crect x='10' y='8.0' width='3' height='24.0' rx='1.5'/%3E%3Crect x='15' y='2.0' width='3' height='36.0' rx='1.5'/%3E%3Crect x='20' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='25' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='30' y='0.0' width='3' height='40.0' rx='1.5'/%3E%3Crect x='35' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='40' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='45' y='11.0' width='3' height='18.0' rx='1.5'/%3E%3Crect x='50' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='55' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='60' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='65' y='14.0' width='3' height='12.0' rx='1.5'/%3E%3Crect x='70' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='75' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='80' y='8.0' width='3' height='24.0' rx='1.5'/%3E%3Crect x='85' y='8.0' width='3' height='24.0' rx='1.5'/%3E%3Crect x='90' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='95' y='14.0' width='3' height='12.0' rx='1.5'/%3E%3Crect x='100' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='105' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='110' y='8.0' width='3' height='24.0' rx='1.5'/%3E%3Crect x='115' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='120' y='0.0' width='3' height='40.0' rx='1.5'/%3E%3Crect x='125' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='130' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='135' y='14.0' width='3' height='12.0' rx='1.5'/%3E%3Crect x='140' y='2.0' width='3' height='36.0' rx='1.5'/%3E%3Crect x='145' y='2.0' width='3' height='36.0' rx='1.5'/%3E%3Crect x='150' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='155' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='160' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='165' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='170' y='8.0' width='3' height='24.0' rx='1.5'/%3E%3Crect x='175' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='180' y='14.0' width='3' height='12.0' rx='1.5'/%3E%3Crect x='185' y='16.0' width='3' height='8.0' rx='1.5'/%3E%3Crect x='190' y='5.0' width='3' height='30.0' rx='1.5'/%3E%3Crect x='195' y='0.0' width='3' height='40.0' rx='1.5'/%3E%3C/svg%3E"); }
+    body.antialiased { background: radial-gradient(90% 38% at 50% 0%, var(--chip) 0%, transparent 70%), #fff !important; }
+    header.bg-light-surface { background: var(--glass) !important; backdrop-filter: blur(10px); position: sticky; top: 0; z-index: 40; }
+    #carta article { border-top: 3px solid var(--accent) !important; }
+    #foto figure { border-color: var(--line) !important; }
+    /* Cajitas de regalo */
+    .gift { position: relative; cursor: pointer; outline: none; -webkit-tap-highlight-color: transparent; }
+    .gift-box {
+      aspect-ratio: 1; border-radius: 18px; position: relative; overflow: hidden;
+      background: linear-gradient(145deg, var(--box-a), var(--box-b));
+      box-shadow: 0 12px 24px -12px rgba(91,15,38,.65);
+      transition: transform .25s ease; animation: giftWiggle 3.4s ease-in-out var(--d, 0s) infinite;
+    }
+    .gift-box::before { content: ""; position: absolute; top: 0; bottom: 0; left: 43%; width: 14%; background: linear-gradient(180deg, #FFD1DB, #F7A8BC); }
+    .gift-box::after  { content: ""; position: absolute; left: 0; right: 0; top: 43%; height: 14%; background: linear-gradient(90deg, #FFD1DB, #F7A8BC); }
+    .gift-bow {
+      position: absolute; z-index: 2; left: 50%; top: 50%; transform: translate(-50%, -50%);
+      width: 46px; height: 46px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      background: #fff; color: #D62839; font-size: 22px; box-shadow: 0 3px 10px rgba(0,0,0,.2);
+    }
+    .gift-num { position: absolute; z-index: 2; top: 8px; right: 8px; background: #fff; color: #5B0F26; font: 700 12px/1 Lato, sans-serif; padding: 5px 9px; border-radius: 999px; }
+    .gift:hover .gift-box, .gift:focus-visible .gift-box { transform: translateY(-5px) rotate(-1.2deg); }
+    .gift:focus-visible .gift-box { outline: 2px solid var(--accent); outline-offset: 3px; }
+    @keyframes giftWiggle { 0%, 82%, 100% { rotate: 0deg; } 86% { rotate: -3deg; } 90% { rotate: 3deg; } 94% { rotate: -2deg; } }
+    .gift-photo { display: none; margin: 0; padding: 8px; border-radius: 18px; background: var(--card); border: 2px solid var(--accent); box-shadow: 0 14px 28px -14px rgba(91,15,38,.5); flex-direction: column; gap: 8px; }
+    .gift.open { cursor: default; }
+    .gift.open .gift-box { display: none; }
+    .gift.open .gift-photo { display: flex; animation: giftPop .6s cubic-bezier(.2,1.35,.4,1) both; }
+    @keyframes giftPop { from { opacity: 0; transform: scale(.55) rotate(-7deg); } to { opacity: 1; transform: none; } }
+    .gift-photo img { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; border-radius: 12px; }
+    .gift-photo figcaption { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; padding: 2px 4px 4px; }
+    .gift-chip { background: var(--chip); color: var(--wine); border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; font: 700 11px/1.3 Lato, sans-serif; }
+    /* Ondas de audio */
+    #player-bar > div, #voice-bar > div {
+      height: 40px; border-radius: 0 !important; background: var(--line) !important;
+      -webkit-mask: var(--wave) center / 100% 100% no-repeat; mask: var(--wave) center / 100% 100% no-repeat;
+    }
+    #player-progress, #voice-progress { height: 100%; border-radius: 0 !important; background: linear-gradient(90deg, var(--wine), var(--accent)) !important; }
+    #voice-progress { width: 0; transition: width .12s linear; }
+    #musica .music-player-progress::after { display: none; }
+    #voice-bar:focus-visible { outline: 2px solid var(--wine); outline-offset: 4px; }
+    #download-songs-btn { border-color: var(--wine); color: var(--wine); }
+    #download-songs-btn:hover { background: var(--wine); color: var(--on-wine); }
+    #download-modal .modal-box { border: 2px solid var(--accent) !important; }
+    @media (prefers-reduced-motion: reduce) { .gift-box { animation: none; } }
+
+    /* ===== Menú y portada ===== */
+    main > section { scroll-margin-top: 88px; }
+    .site-header.bg-light-surface { background: var(--glass) !important; border-bottom: 1px solid rgba(243,202,212,.7); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
+    .site-logo { font-size: 22px; line-height: 1; color: var(--ink-strong); white-space: nowrap; }
+    .nav-pill { display: flex; gap: 2px; padding: 5px; max-width: 100%; overflow-x: auto; scrollbar-width: none; border: 1px solid var(--line); border-radius: 999px; background: var(--glass); }
+    .nav-pill::-webkit-scrollbar { display: none; }
+    .nav-link { flex: 0 0 auto; white-space: nowrap; padding: 8px 15px; border-radius: 999px; font: 400 13px/1 Lato, sans-serif; color: var(--ink-2); transition: background .18s, color .18s; }
+    .nav-link:hover { color: var(--wine); background: var(--chip); }
+    .nav-link.is-active { font-weight: 700; color: var(--wine); background: var(--chip); }
+
+    .hero { position: relative; isolation: isolate; display: flex; flex-direction: column; overflow: hidden; min-height: 85vh; min-height: min(88svh, 820px); }
+    .hero-bg { position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, var(--bg-a), var(--bg-b)); }
+    .hero-bg::before { content: ""; position: absolute; inset: -8%; background: url("imagen.jpeg") center / cover no-repeat; filter: blur(26px) saturate(.7); opacity: .22; }
+    .hero-bg::after {
+      content: ""; position: absolute; inset: 0;
+      background:
+        radial-gradient(circle 22px at 14% 22%, rgba(255,255,255,.85), transparent),
+        radial-gradient(circle 12px at 8% 42%, rgba(255,255,255,.8), transparent),
+        radial-gradient(circle 30px at 29% 30%, rgba(255,255,255,.55), transparent),
+        radial-gradient(circle 16px at 76% 16%, rgba(255,255,255,.8), transparent),
+        radial-gradient(circle 26px at 91% 34%, rgba(255,255,255,.6), transparent),
+        radial-gradient(circle 12px at 83% 58%, rgba(255,255,255,.8), transparent),
+        linear-gradient(180deg, rgba(253,241,243,.55), rgba(251,231,235,.7));
+    }
+    .hero-inner { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 18px; width: 100%; max-width: 760px; margin: 0 auto; padding: 72px 24px 40px; text-align: center; }
+    .hero-kicker { font: 700 11px/1.5 Lato, sans-serif; letter-spacing: .18em; text-transform: uppercase; color: var(--wine); }
+    .hero-kicker i { font-style: normal; color: var(--accent); margin: 0 8px; }
+    .hero-title { font-family: "EB Garamond", serif; font-weight: 500; font-size: clamp(2.4rem, 8.5vw, 4.4rem); line-height: 1.08; letter-spacing: -.01em; color: var(--title); text-wrap: balance; }
+    .hero-title em { font-style: italic; color: var(--ink-strong); }
+    .hero-text { max-width: 30rem; font-size: clamp(1rem, 2.6vw, 1.1rem); line-height: 1.6; color: var(--ink); text-wrap: pretty; }
+    .hero-btn { display: inline-flex; align-items: center; gap: 8px; margin-top: 6px; padding: 14px 30px; border-radius: 999px; background: var(--wine); color: var(--on-wine); font: 700 14px/1 Lato, sans-serif; box-shadow: 0 10px 22px -10px rgba(91,15,38,.7); transition: transform .2s, background .2s; }
+    .hero-btn:hover { background: var(--wine-soft); transform: translateY(-2px); }
+    .hero-pills { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; padding: 20px 16px 28px; }
+    .hero-pills a { display: inline-flex; align-items: center; gap: 7px; padding: 9px 16px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); color: var(--ink); font: 700 12px/1 Lato, sans-serif; box-shadow: 0 2px 8px rgba(91,15,38,.06); transition: background .18s, transform .18s; }
+    .hero-pills a:hover { background: var(--chip); transform: translateY(-1px); }
+    .hero-pills .material-symbols-outlined { font-size: 15px; color: var(--wine); }
+    @media (max-width: 639px) {
+      .site-logo { font-size: 20px; }
+      .nav-link { padding: 8px 12px; font-size: 12px; }
+      .hero { min-height: 82svh; }
+      .hero-inner { padding: 48px 20px 28px; gap: 16px; }
+      .hero-kicker { font-size: 10px; letter-spacing: .14em; }
+      .hero-btn { padding: 13px 26px; }
+      .hero-pills { gap: 8px; padding: 16px 12px 24px; }
+      .hero-pills a { padding: 8px 13px; }
+    }
+
+    /* ===== Tema unificado (igual que la portada) + modo oscuro ===== */
+    :root {
+      --t-primary:#5B0F26; --t-on-primary:#FFFFFF; --t-primary-container:#7B1A36; --t-on-primary-container:#FFE3E9;
+      --t-secondary:#B3243E; --t-on-secondary:#FFFFFF; --t-secondary-container:#FFD6DF; --t-on-secondary-container:#5B0F26;
+      --t-background:#FFFAFB; --t-on-background:#2B0F17; --t-surface:#FFFAFB; --t-surface-dim:#F6DDE3; --t-surface-bright:#FFFAFB;
+      --t-surface-container-lowest:#FFFFFF; --t-surface-container-low:rgba(255,255,255,.55); --t-surface-container:#FFEDF1;
+      --t-surface-container-high:#FFE3E9; --t-surface-container-highest:#FBD5DE;
+      --t-on-surface:#2B0F17; --t-surface-variant:#FFE0E7; --t-on-surface-variant:#6B3A47; --t-outline:#B58593; --t-outline-variant:#F3CAD4;
+      --wine:#5B0F26; --wine-soft:#7B1A36; --title:#5B0F26; --ink:#2B0F17; --ink-strong:#3B0A16; --ink-2:#4A2330;
+      --accent:#D62839; --line:#F3CAD4; --chip:#FFE3EA; --card:#FFFFFF; --on-wine:#FFFFFF; --glass:rgba(255,255,255,.78);
+      --bg-a:#FFFFFF; --bg-b:#FFEEF2; --box-a:#8F1D3A; --box-b:#5B0F26;
+    }
+    html.dark {
+      color-scheme: dark;
+      --t-primary:#F7B6C6; --t-on-primary:#2A0D17; --t-primary-container:#FFD1DB; --t-on-primary-container:#4A1220;
+      --t-secondary:#F2A7B8; --t-on-secondary:#2A0D17; --t-secondary-container:#6B2434; --t-on-secondary-container:#FFE3E9;
+      --t-background:#2A0D17; --t-on-background:#FBECEF; --t-surface:#2A0D17; --t-surface-dim:#1C0810; --t-surface-bright:#411A28;
+      --t-surface-container-lowest:#3A1422; --t-surface-container-low:rgba(255,255,255,.04); --t-surface-container:#33121D;
+      --t-surface-container-high:#411A28; --t-surface-container-highest:#4D2231;
+      --t-on-surface:#FBECEF; --t-surface-variant:#4D2231; --t-on-surface-variant:#E7C3CC; --t-outline:#B68A96; --t-outline-variant:#5A2A3A;
+      --wine:#F7B6C6; --wine-soft:#FFD1DB; --title:#FFD1DB; --ink:#FBECEF; --ink-strong:#FFE3E9; --ink-2:#E7C3CC;
+      --accent:#E5384B; --line:#5A2A3A; --chip:#4A1B2A; --card:#3A1422; --on-wine:#2A0D17; --glass:rgba(42,13,23,.78);
+      --bg-a:#2E0F1A; --bg-b:#1C0810; --box-a:#B02343; --box-b:#7B1A36;
+    }
+    body.antialiased {
+      background:
+        radial-gradient(circle 80px at 12% 12%, rgba(255,255,255,.55), transparent),
+        radial-gradient(circle 120px at 88% 28%, rgba(255,255,255,.45), transparent),
+        radial-gradient(circle 100px at 18% 70%, rgba(255,255,255,.4), transparent),
+        radial-gradient(circle 130px at 85% 88%, rgba(255,255,255,.45), transparent),
+        linear-gradient(180deg, var(--bg-a), var(--bg-b)) !important;
+      background-attachment: fixed !important;
+    }
+    html.dark body.antialiased {
+      background:
+        radial-gradient(circle 140px at 14% 14%, rgba(229,56,75,.10), transparent),
+        radial-gradient(circle 180px at 86% 80%, rgba(229,56,75,.08), transparent),
+        linear-gradient(180deg, var(--bg-a), var(--bg-b)) !important;
+      background-attachment: fixed !important;
+    }
+    .hero-bg { background: none; }
+    .hero-bg::before { -webkit-mask: linear-gradient(#000 55%, transparent); mask: linear-gradient(#000 55%, transparent); }
+    .hero-bg::after {
+      background:
+        radial-gradient(circle 22px at 14% 22%, rgba(255,255,255,.85), transparent),
+        radial-gradient(circle 12px at 8% 42%, rgba(255,255,255,.8), transparent),
+        radial-gradient(circle 30px at 29% 30%, rgba(255,255,255,.55), transparent),
+        radial-gradient(circle 16px at 76% 16%, rgba(255,255,255,.8), transparent),
+        radial-gradient(circle 26px at 91% 34%, rgba(255,255,255,.6), transparent),
+        radial-gradient(circle 12px at 83% 58%, rgba(255,255,255,.8), transparent);
+    }
+    html.dark .hero-bg::before { opacity: .12; }
+    html.dark .hero-bg::after { opacity: .2; }
+    #voice-bar:focus-visible { outline-color: var(--wine); }
+    #theme-toggle {
+      position: fixed; z-index: 70; right: max(16px, env(safe-area-inset-right)); bottom: max(16px, env(safe-area-inset-bottom));
+      width: 48px; height: 48px; border-radius: 50%; display: flex; align-items: center; justify-content: center;
+      background: var(--glass); -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+      border: 1px solid var(--line); color: var(--wine); cursor: pointer;
+      box-shadow: 0 8px 20px -8px rgba(91,15,38,.45); transition: transform .2s ease, background .2s ease;
+    }
+    #theme-toggle:hover { transform: scale(1.07); }
+    #theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+    #theme-toggle .material-symbols-outlined { font-size: 24px; }
+
+    @media (max-width: 639px) {
+      main > section { scroll-margin-top: 124px; }
+      #carta { padding-top: 48px; padding-bottom: 48px; }
+      #carta article { padding: 24px 20px !important; }
+      #letter-display { gap: 14px; }
+      #letter-display p { font-size: 17px; line-height: 1.7; overflow-wrap: break-word; }
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div id="hearts-bg" aria-hidden="true"></div>
+  <div id="fx-layer" aria-hidden="true"></div>
+  <button id="theme-toggle" type="button" aria-label="Cambiar a modo oscuro" aria-pressed="false"><span id="theme-icon" class="material-symbols-outlined" aria-hidden="true">dark_mode</span></button>
+
+
+  <div class="min-h-screen flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Minimal Editorial Header -->
+    <header class="site-header bg-light-surface w-full">
+      <div class="max-w-6xl mx-auto px-page-margin py-3 flex flex-col items-center gap-3 sm:flex-row sm:justify-between sm:gap-6">
+        <a href="#inicio" class="site-logo font-headline">Para mi niña</a>
+        <nav class="nav-pill" aria-label="Navegación principal">
+          <a href="#inicio" class="nav-link is-active">Inicio</a>
+          <a href="#recuerdos" class="nav-link">Recuerdos</a>
+          <a href="#carta" class="nav-link">Sorpresa 1</a>
+          <a href="#musica" class="nav-link">Sorpresa 2</a>
+          <a href="#mensaje" class="nav-link">Sorpresa 3</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section id="inicio" class="hero">
+        <div class="hero-bg" aria-hidden="true"></div>
+        <div class="hero-inner">
+          <span class="hero-kicker"><i>&#10022;</i>19 de diciembre · Feliz cumpleaños<i>&#10022;</i></span>
+          <h1 class="hero-title">Feliz cumpleaños <em>Amor</em></h1>
+          <p class="hero-text">Una pequeña página despues de mucho tiempo, ojala te guste amor la hice con muchisimo cariño.</p>
+          <a href="#foto" class="hero-btn"><span class="material-symbols-outlined" style="font-size:18px" aria-hidden="true">mail</span><span>Click Aqui</span></a>
+        </div>
+        <nav class="hero-pills" aria-label="Sorpresas">
+          <a href="#carta"><span class="material-symbols-outlined" style="font-variation-settings:'FILL' 1" aria-hidden="true">favorite</span>Sorpresa 1</a>
+          <a href="#musica"><span class="material-symbols-outlined" aria-hidden="true">music_note</span>Sorpresa 2</a>
+          <a href="#mensaje"><span class="material-symbols-outlined" aria-hidden="true">mic</span>Sorpresa 3</a>
+        </nav>
+      </section>
+
+      <!-- Photo Memory Section -->
+      <section id="foto" class="bg-light-surface-container-low border-y border-light-outline-variant py-16 md:py-24">
+        <div class="max-w-5xl mx-auto px-page-margin">
+          <div class="grid grid-cols-1 md:grid-cols-12 items-center gap-10 md:gap-16">
+            <div class="md:col-span-6">
+              <figure class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-md shadow-sm max-w-sm md:max-w-none mx-auto">
+                <img src="imagen.jpeg" alt="Retrato cálido de Marilyn bajo la luz dorada de la tarde" class="w-full aspect-[3/4] object-cover rounded-lg">
+                <figcaption class="pt-gutter-md pb-gutter-xs px-gutter-xs flex items-center justify-between gap-gutter-md">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+                    Tu sonrisa favorita
+                  </span>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+                    Recuerdo · 2025
+                  </span>
+                </figcaption>
+              </figure>
+            </div>
+
+            <div class="md:col-span-6 flex flex-col items-start gap-gutter-md">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-widest">
+                Una fotografía para recordar
+              </span>
+
+              <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+                Tu luz en los días simples
+              </h2>
+
+              <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+                Hay instantes que merecen quedarse quietos. Esta es mi forma de enmarcar uno de esos momentos en los que todo se siente más bonito solo porque estás tú.
+              </p>
+
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant max-w-prose text-pretty">
+                Gracias por hacer que lo cotidiano se vuelva especial, por tu calidez y por cada risa compartida.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Photo Carousel Section -->
+      <section id="recuerdos" class="max-w-5xl mx-auto px-page-margin py-16 md:py-24">
+      <div class="flex flex-col gap-gutter-xl">
+        <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest">Álbum de recuerdos</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Nuestros momentos juntos</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant">Toca cada regalito para abrirlo &#127873;</p>
+          </div>
+          <div class="flex items-center gap-gutter-md">
+            <span id="gift-count" class="font-label text-label-sm text-light-secondary">0 / 15 abiertas</span>
+            <button id="gift-open-all" type="button" class="px-gutter-lg py-2 rounded-full border border-light-primary text-light-primary hover:bg-light-primary hover:text-light-on-primary transition-colors font-label text-label-lg">Abrir todas</button>
+          </div>
+        </div>
+        <div id="gift-grid" class="grid grid-cols-2 md:grid-cols-3 items-start gap-gutter-md sm:gap-gutter-lg">
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 1" style="--d:0.4s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">01</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(1).jpg" data-ima="1" alt="Recuerdo 1 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">El que te estresa jajaja</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 2" style="--d:0.7s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">02</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(2).jpg" data-ima="2" alt="Recuerdo 2 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Momentos en el terminal</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 3" style="--d:1.1s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">03</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(3).jpg" data-ima="3" alt="Recuerdo 3 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Mi foto favorita</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 4" style="--d:1.5s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">04</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(4).jpg" data-ima="4" alt="Recuerdo 4 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Mi ángulo favorito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 5" style="--d:1.9s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">05</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(5).jpg" data-ima="5" alt="Recuerdo 5 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 6" style="--d:2.2s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">06</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(6).jpg" data-ima="6" alt="Recuerdo 6 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 7" style="--d:2.6s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">07</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(7).jpg" data-ima="7" alt="Recuerdo 7 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 8" style="--d:3.0s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">08</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(8).jpg" data-ima="8" alt="Recuerdo 8 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 9" style="--d:0.3s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">09</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(9).jpg" data-ima="9" alt="Recuerdo 9 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 10" style="--d:0.7s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">10</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(10).jpg" data-ima="10" alt="Recuerdo 10 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 11" style="--d:1.1s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">11</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(11).jpg" data-ima="11" alt="Recuerdo 11 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 12" style="--d:1.4s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">12</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(12).jpg" data-ima="12" alt="Recuerdo 12 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 13" style="--d:1.8s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">13</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(13).jpg" data-ima="13" alt="Recuerdo 13 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 14" style="--d:2.2s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">14</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(14).jpg" data-ima="14" alt="Recuerdo 14 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        <div class="gift" data-gift role="button" tabindex="0" aria-label="Abrir regalo 15" style="--d:2.5s">
+          <div class="gift-box" aria-hidden="true"><span class="gift-num">15</span><span class="gift-bow">&#10084;</span></div>
+          <figure class="gift-photo">
+            <img src="ima%20(15).jpg" data-ima="15" alt="Recuerdo 15 de Marilyn">
+            <figcaption><span class="gift-chip">&#10084; Foto desbloqueada</span><span class="gift-cap font-body text-body-md text-light-on-surface">Un recuerdito</span></figcaption>
+          </figure>
+        </div>
+        </div>
+      </div>
+    </section>
+
+      <!-- Birthday Letter Section -->
+      <section id="carta" class="max-w-5xl mx-auto px-page-margin py-16 md:py-24">
+        <div class="max-w-2xl mx-auto flex flex-col gap-gutter-xl">
+          <div class="text-center flex flex-col items-center gap-gutter-sm">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-widest">
+              Palabras para ti
+            </span>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">
+              Una carta en tu cumpleaños
+            </h2>
+          </div>
+
+          <!-- COMPONENT: card-elevated (Stationery Letter) -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-xl md:p-12 shadow-sm flex flex-col gap-gutter-lg">
+            <header class="flex flex-wrap items-center justify-between gap-gutter-sm pb-gutter-md border-b border-light-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant uppercase tracking-wider">
+                Para: Marilyn
+              </span>
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">
+                19 de diciembre
+              </span>
+            </header>
+
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-primary italic">
+              Querida Marilyn,
+            </h3>
+
+            <div id="letter-display" class="flex flex-col gap-gutter-md font-body text-body-lg text-light-on-surface text-pretty">
+              <h2 class="font-headline text-title-lg text-light-on-surface">Para mi niña, en sus 19 años ❤️</h2>
+              <p data-design-text-token="body-lg">Hoy es un día muy especial, hoy cumples 19 años y de verdad no sabes lo feliz que me hace poder estar contigo en un día como este. A veces me pongo a pensar que hace 19 años llegaste a este mundo sin imaginar todas las cosas bonitas que todavía te esperaban, y mucho menos que algún día ibas a llegar a ser alguien tan importante para mí. Me hubiera gustado conocerte desde mucho antes, haber podido acompañarte en cada una de tus etapas, conocer a esa niña que fuiste y ver cómo poco a poco te convertías en la personita tan maravillosa que eres hoy. Pero supongo que la vida tiene sus propios tiempos y que, de alguna manera, tenía que llegar el momento en el que nuestros caminos se encontraran.</p>
+              <p data-design-text-token="body-lg">Y bueno, hoy llegas a tus 19 el 19 jsjsjs, tus 19 añitos, y si me preguntan qué nota te pondría, definitivamente sería un 19 de 19, porque para mí eres una niña increíble, con tus virtudes, tus ocurrencias, tus enojitos y todas esas cositas que te hacen ser tú. No necesitas ser perfecta, porque así como eres tienes un lugar demasiado especial en mi corazón. Me encanta que seas tú, con tu forma de hablar, de reírte, de molestarte por cositas y hasta con esas pequeñas manías que seguramente ni tú misma notas. Son detalles que quizás parecen insignificantes, pero que hacen que cada día me enamore un poquito más de ti.</p>
+              <p data-design-text-token="body-lg">Quiero aprovechar esta cartita para decirte algunas cosas que quizás no siempre te digo, o que a veces no sé cómo expresar. Primero, quiero que sepas que me siento muy afortunado de tenerte en mi vida, de poder compartir mis días contigo, de verte sonreír, de abrazarte y de tener esos pequeños momentos que para otras personas pueden parecer cualquier cosa, pero que para mí significan muchísimo. No sabes lo bonito que es tener a alguien con quien compartir mis pensamientos, mis alegrías, mis tonterías y hasta mis días difíciles. Me gusta saber que existes, que puedo hablar contigo y que, entre tantas personas en este mundo, tengo la suerte de poder llamarte mi niña.</p>
+              <p data-design-text-token="body-lg">Me encanta tu forma de ser, tus ocurrencias, tu sonrisa y hasta esas cositas que quizás tú no notas, pero que yo sí. Me gusta observarte, escucharte cuando me cuentas cualquier cosa, verte emocionarte por algo que te gusta y descubrir cada día un poquito más de ti. A veces quisiera que pudieras verte con mis ojos, aunque sea por un ratito, para que entiendas lo bonita que eres para mí y todo lo que transmites sin siquiera intentarlo. No quiero que nunca dudes de lo especial que eres, porque de verdad lo eres, y espero poder recordártelo siempre, incluso en esos días en los que no te sientas tan bien contigo misma.</p>
+              <p data-design-text-token="body-lg">También quiero que sepas que admiro mucho a la persona que eres. Sé que tienes sueños, metas, miedos y muchas cosas que quizás guardas para ti, y quiero que nunca dejes de luchar por aquello que te hace feliz. No permitas que un mal día te haga pensar que no eres capaz, ni que las dificultades te hagan olvidar todo lo que vales. Eres mucho más fuerte de lo que a veces crees y tienes tantas cosas bonitas por delante. Quiero que sigas creciendo, aprendiendo, equivocándote, descubriendo cosas nuevas y convirtiéndote en esa mujer que tanto deseas ser. Y si en algún momento sientes que el mundo se te viene encima, espero poder ser ese abrazo en el que encuentres un poquito de tranquilidad.</p>
+              <p data-design-text-token="body-lg">Hoy deseo de todo corazón que esta nueva etapa venga llena de cosas bonitas para ti, que cumplas cada una de tus metas, que nunca te falten motivos para sonreír y que puedas sentirte orgullosa de la persona que eres. Quiero verte cumplir tus sueños, verte feliz y acompañarte en todos esos momentos importantes que todavía te faltan por vivir. Quiero celebrar tus logros, aplaudir cada uno de tus avances y recordarte lo orgulloso que estoy de ti, incluso por aquellas pequeñas cosas que quizás para ti no sean tan importantes, pero que yo sé cuánto esfuerzo te costaron.</p>
+              <p data-design-text-token="body-lg">Espero que estos 19 años sean el comienzo de una etapa maravillosa, que conozcas lugares nuevos, vivas experiencias inolvidables, tengas muchas oportunidades y que la vida te sorprenda de las maneras más bonitas. Que nunca pierdas esa esencia tan tuya, que sigas teniendo esa sonrisa que tanto me gusta y que siempre encuentres razones para ser feliz. Y si pudiera pedir algo por ti, sería que la vida te trate bonito, que te devuelva todo lo bueno que das y que nunca te falte amor, tranquilidad y personas que sepan valorar lo increíble que eres.</p>
+              <p data-design-text-token="body-lg">Sé que no todo en la vida será perfecto, que tendremos días buenos y otros no tanto, pero si algo quiero es que sigamos construyendo recuerdos juntos, que tengamos muchas más fechas especiales que celebrar y que nunca nos falten las ganas de elegirnos y cuidarnos. No quiero que nuestra historia sea solamente de momentos bonitos, también quiero que aprendamos juntos, que sepamos escucharnos, comprendernos y apoyarnos cuando las cosas no salgan como esperamos. Porque para mí querer a alguien también significa estar dispuesto a construir, tener paciencia y demostrar con pequeños detalles que esa persona importa.</p>
+              <p data-design-text-token="body-lg">Me gustaría que algún día, cuando miremos hacia atrás, podamos recordar todas estas etapas y sonreír al pensar en lo mucho que hemos vivido. Que tengamos fotografías de viajes, conversaciones interminables, fechas que solo nosotros entendamos, bromas que nunca dejen de darnos risa y un montón de recuerdos que nos hagan decir: qué bonito fue vivir todo esto juntos. Todavía nos quedan muchísimas cosas por conocer, lugares por visitar, canciones por dedicar y momentos que espero poder compartir contigo.</p>
+              <p data-design-text-token="body-lg">También quiero que sepas que no necesitas hacer nada extraordinario para hacerme feliz, muchas veces basta con tenerte cerquita, escuchar tu voz o simplemente pasar un ratito contigo. Son esas pequeñas cosas las que me hacen darme cuenta de lo mucho que te quiero. A veces un abrazo tuyo puede mejorarme el día sin que te des cuenta, y un mensajito tuyo puede sacarme una sonrisa incluso cuando estoy ocupado. Me gusta esa sensación de saber que tengo a alguien tan especial en mi vida y que puedo encontrar felicidad en cosas tan sencillas como estar a tu lado.</p>
+              <p data-design-text-token="body-lg">Quiero seguir conociéndote, incluso en esas partes de ti que todavía no me has mostrado. Quiero conocer tus nuevos gustos, escuchar tus nuevas historias, saber qué cosas te hacen ilusión y cuáles son tus mayores sueños. Quiero estar presente no solamente en tus cumpleaños o en las fechas importantes, sino también en los días normales, esos en los que no pasa nada extraordinario. Porque al final son esos días los que forman gran parte de nuestra vida y me gustaría que muchos de ellos los compartiéramos juntos.</p>
+              <p data-design-text-token="body-lg">Perdón si a veces no encuentro las palabras adecuadas, si no siempre soy el mejor expresando mis sentimientos o si me faltan detalles por mejorar, pero créeme que todo lo que hago por ti lo hago con mucho cariño, porque me importas y porque me gusta verte feliz. Sé que todavía tengo muchas cosas por aprender y mejorar, pero quiero seguir haciéndolo, no solamente por mí, sino también por nosotros. Quiero que siempre sientas que tienes a alguien que te escucha, que te apoya, que se preocupa por ti y que quiere verte bien.</p>
+              <p data-design-text-token="body-lg">Y bueno, mi niña, espero que disfrutes muchísimo tus 19 años, que hoy te consientan, que sonrías un montón y que recibas todo el amor que mereces, porque eres una personita increíble y mereces cosas muy bonitas en esta vida. Ojalá pudiera guardar cada sonrisa que tengas hoy para que puedas volver a verla en esos días en los que necesites recordar lo feliz que puedes llegar a ser. Disfruta mucho tu día, come algo rico, ríete bastante y nunca olvides lo especial que eres.</p>
+              <p data-design-text-token="body-lg">Quiero que esta fecha no sea solamente un cumpleaños más, sino un recuerdo bonito que puedas guardar en tu corazón. Y espero que cuando vuelvas a leer esta cartita, quizás dentro de unos meses o incluso cuando cumplas muchos años más, puedas recordar cuánto te quiero y lo feliz que me hace haber podido compartir contigo este pedacito de tu vida.</p>
+              <p data-design-text-token="body-lg">Feliz cumpleaños, mi amor.</p>
+              <p data-design-text-token="body-lg">Gracias por existir, por llegar a mi vida y por permitirme ser parte de la tuya. Gracias por cada sonrisa, cada abrazo, cada conversación y cada momento que me has regalado. No sé qué nos tenga preparado el futuro, pero sí sé que hoy me hace muy feliz estar contigo y que deseo de corazón que podamos seguir sumando muchísimas experiencias juntos.</p>
+              <p data-design-text-token="body-lg">Espero que este sea uno de muchísimos cumpleaños que podamos compartir, que pueda seguir felicitándote cada 29 de diciembre, verte crecer, cumplir tus sueños y recordarte lo maravillosa que eres. Y quién sabe, quizás algún día leamos esta cartita juntos y nos riamos de algunas de las cositas que escribí jsjsjs.</p>
+              <p data-design-text-token="body-lg">Te amo muchísimo, más de lo que a veces puedo explicar con palabras. Nunca dudes de lo importante que eres para mí, mi niña bonita.</p>
+              <p data-design-text-token="body-lg">Te amo 3 millones más 🫶🏻❤️</p>
+            </div>
+
+            <div id="letter-editor" hidden class="flex flex-col gap-gutter-md">
+              <label for="letter-textarea" class="font-label text-label-sm text-light-on-surface-variant">
+                Escribe aquí tu carta personalizada para Marilyn:
+              </label>
+              <textarea id="letter-textarea" rows="8" class="w-full rounded-lg bg-light-surface border border-light-outline-variant p-gutter-md font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-light-primary"></textarea>
+            </div>
+
+            <footer class="pt-gutter-md border-t border-light-outline-variant flex flex-wrap items-end justify-between gap-gutter-md">
+              <div class="flex flex-col gap-gutter-xs">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">
+                  Con todo mi amor,
+                </span>
+                <span data-design-text-token="title-lg" class="font-headline text-title-lg text-light-on-surface italic">
+                  Tu morenito
+                </span>
+              </div>
+
+              <div class="flex items-center gap-gutter-sm">
+                <!-- COMPONENT: button-secondary -->
+                
+              </div>
+            </footer>
+          </article>
+        </div>
+      </section>
+
+      <!-- Simple Aesthetic Music Player Section -->
+      <audio id="player-audio" preload="metadata"></audio>
+      <section id="musica" class="bg-light-surface-container-low border-t border-light-outline-variant py-16 md:py-20">
+        <div class="max-w-2xl mx-auto px-page-margin flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-secondary uppercase tracking-widest">
+              Banda sonora
+            </span>
+            <h2 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface text-balance">
+              Una canción para este momento
+            </h2>
+          </div>
+
+          <div class="music-player rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-5">
+            <div class="music-player-controls flex items-center justify-center gap-5 sm:gap-8">
+              <button id="player-prev" type="button" aria-label="Canción anterior" class="music-player-skip inline-flex items-center justify-center w-11 h-11 rounded-full text-light-primary hover:bg-light-surface-container transition-colors">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">skip_previous</span>
+              </button>
+
+              <button id="player-toggle" type="button" aria-label="Reproducir o pausar" class="music-player-play inline-flex items-center justify-center w-16 h-16 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container shadow-sm transition-all">
+                <span id="player-toggle-icon" class="material-symbols-outlined text-4xl" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">play_arrow</span>
+              </button>
+
+              <button id="player-next" type="button" aria-label="Siguiente canción" class="music-player-skip inline-flex items-center justify-center w-11 h-11 rounded-full text-light-primary hover:bg-light-surface-container transition-colors">
+                <span class="material-symbols-outlined text-2xl" aria-hidden="true">skip_next</span>
+              </button>
+            </div>
+
+            <div class="flex flex-col gap-1">
+              <div id="player-bar" role="slider" tabindex="0" aria-label="Posición de la canción" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="music-player-seek w-full py-2 cursor-pointer touch-none focus-visible:outline-none">
+                <div class="w-full h-1.5 rounded-full bg-light-surface-variant overflow-visible">
+                  <div id="player-progress" class="music-player-progress h-full rounded-full bg-light-primary" style="width: 0%;"></div>
+                </div>
+              </div>
+              <div class="flex items-center justify-between px-0.5">
+                <span id="player-current-time" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">00:00</span>
+                <span id="player-duration" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">00:00</span>
+              </div>
+            </div>
+
+          
+          </div>
+        </div>
+      </section>
+
+
+      <!-- Mensaje de voz -->
+      <section id="mensaje" class="max-w-5xl mx-auto px-page-margin py-16 md:py-24">
+        <div class="max-w-2xl mx-auto flex flex-col gap-gutter-lg">
+          <div class="text-center flex flex-col items-center gap-gutter-xs">
+            <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest">Lo último</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance">Mi mensaje para ti</h2>
+          </div>
+          <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant p-gutter-lg md:p-gutter-xl shadow-sm flex flex-col gap-4" style="border-top:3px solid var(--accent)">
+            <div class="flex items-center gap-4">
+              <button id="voice-toggle" type="button" aria-label="Reproducir mensaje" class="inline-flex items-center justify-center w-14 h-14 shrink-0 rounded-full bg-light-primary text-light-on-primary hover:bg-light-primary-container shadow-sm transition-colors">
+                <span id="voice-icon" class="material-symbols-outlined text-3xl" style="font-variation-settings: 'FILL' 1;" aria-hidden="true">play_arrow</span>
+              </button>
+              <div class="flex flex-col">
+                <span class="font-label text-label-sm text-light-secondary uppercase tracking-widest">Mensaje de voz</span>
+                <span class="font-headline text-title-lg text-light-on-surface">Mi mensaje</span>
+              </div>
+            </div>
+            <div id="voice-bar" role="slider" tabindex="0" aria-label="Posición del mensaje" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" class="w-full cursor-pointer touch-none">
+              <div><div id="voice-progress"></div></div>
+            </div>
+            <div class="flex items-center justify-between px-0.5">
+              <span id="voice-time" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">00:00</span>
+              <span id="voice-duration" class="font-label text-label-sm text-light-on-surface-variant tabular-nums">00:00</span>
+            </div>
+            <p id="voice-hint" hidden class="font-body text-label-sm text-light-on-surface-variant text-center">Guarda tu audio como <b>mensaje.mp3</b> en la misma carpeta que este HTML.</p>
+            <audio id="voice-audio" preload="metadata">
+              <source src="mio.mp3" type="audio/mpeg"><source src="mensaje.m4a" type="audio/mp4"><source src="mensaje.ogg" type="audio/ogg"><source src="mensaje.wav" type="audio/wav">
+            </audio>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Quiet Footer -->
+    <footer class="border-t border-light-outline-variant bg-light-surface py-gutter-xl">
+      <div class="max-w-5xl mx-auto px-page-margin flex items-center justify-center gap-gutter-sm text-light-on-surface-variant">
+        <span class="material-symbols-outlined text-body-md text-light-primary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">
+          Hecho especialmente para Marilyn · Feliz cumpleaños
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+
+
+  <script>
+    (function () {
+      var STORAGE_KEY = 'marilyn_birthday_letter_v1';
+      var displayEl = document.getElementById('letter-display');
+      var editorEl = document.getElementById('letter-editor');
+      var textareaEl = document.getElementById('letter-textarea');
+      var toggleBtn = document.getElementById('toggle-edit-btn');
+      var btnLabel = toggleBtn ? toggleBtn.querySelector('span') : null;
+      var isEditing = false;
+
+      function renderParagraphs(text) {
+        if (!displayEl) return;
+        var parts = text.split(/\n\s*\n/).filter(function (p) { return p.trim().length > 0; });
+        if (parts.length === 0) return;
+        displayEl.innerHTML = '';
+        parts.forEach(function (part) {
+          var p = document.createElement('p');
+          p.setAttribute('data-design-text-token', 'body-lg');
+          p.textContent = part.trim();
+          displayEl.appendChild(p);
+        });
+      }
+
+      try {
+        var saved = localStorage.getItem(STORAGE_KEY);
+        if (saved && saved.trim().length > 0) {
+          renderParagraphs(saved);
+        }
+      } catch (e) {}
+
+      if (toggleBtn && displayEl && editorEl && textareaEl && btnLabel) {
+        toggleBtn.addEventListener('click', function () {
+          if (!isEditing) {
+            var currentParagraphs = Array.prototype.slice.call(displayEl.querySelectorAll('p'))
+              .map(function (p) { return p.textContent.trim(); })
+              .join('\n\n');
+            textareaEl.value = currentParagraphs;
+            displayEl.hidden = true;
+            editorEl.hidden = false;
+            btnLabel.textContent = 'Guardar carta';
+            isEditing = true;
+            textareaEl.focus();
+          } else {
+            var updated = textareaEl.value.trim();
+            if (updated.length > 0) {
+              renderParagraphs(updated);
+              try {
+                localStorage.setItem(STORAGE_KEY, updated);
+              } catch (e) {}
+            }
+            editorEl.hidden = true;
+            displayEl.hidden = false;
+            btnLabel.textContent = 'Editar carta';
+            isEditing = false;
+          }
+        });
+      }
+
+      // Probar varias extensiones de imagen automaticamente
+      (function () {
+        var exts = ['jpg', 'jpeg', 'png', 'webp', 'JPG', 'JPEG', 'PNG', 'WEBP', 'jfif', 'gif', 'avif'];
+        document.querySelectorAll('img[data-ima]').forEach(function (img) {
+          var tries = 0;
+          img.addEventListener('error', function () {
+            tries++;
+            if (tries < exts.length) {
+              img.src = 'ima (' + img.getAttribute('data-ima') + ').' + exts[tries];
+            }
+          });
+          if (img.complete && img.naturalWidth === 0) { img.dispatchEvent(new Event('error')); }
+        });
+      })();
+
+      // Photo Carousel
+      var slides = Array.prototype.slice.call(document.querySelectorAll('[data-carousel-slide]'));
+      var dots = Array.prototype.slice.call(document.querySelectorAll('[data-carousel-dot]'));
+      var prevBtn = document.getElementById('carousel-prev');
+      var nextBtn = document.getElementById('carousel-next');
+      var activeIndex = 0;
+
+      function updateCarousel() {
+        if (slides.length === 0) return;
+        var visibleCount = window.innerWidth >= 1024 ? 3 : (window.innerWidth >= 640 ? 2 : 1);
+        slides.forEach(function (slide, idx) {
+          var isVisible = false;
+          for (var offset = 0; offset < visibleCount; offset++) {
+            if ((activeIndex + offset) % slides.length === idx) {
+              isVisible = true;
+              break;
+            }
+          }
+          slide.hidden = !isVisible;
+        });
+        dots.forEach(function (dot, idx) {
+          if (idx === activeIndex) {
+            dot.classList.remove('bg-light-outline-variant');
+            dot.classList.add('bg-light-primary');
+          } else {
+            dot.classList.remove('bg-light-primary');
+            dot.classList.add('bg-light-outline-variant');
+          }
+        });
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', function () {
+          activeIndex = (activeIndex - 1 + slides.length) % slides.length;
+          updateCarousel();
+        });
+      }
+
+      if (nextBtn) {
+        nextBtn.addEventListener('click', function () {
+          activeIndex = (activeIndex + 1) % slides.length;
+          updateCarousel();
+        });
+      }
+
+      dots.forEach(function (dot, idx) {
+        dot.addEventListener('click', function () {
+          activeIndex = idx;
+          updateCarousel();
+        });
+      });
+
+      window.addEventListener('resize', updateCarousel);
+      updateCarousel();
+
+      // ---------- Reproductor de música ----------
+      // Archivos: musica1.mp3 ... musica11.mp3 (en la misma carpeta que este HTML).
+      // Si los guardas en una subcarpeta, cámbialo aquí. Ej: var CARPETA_MUSICA = 'musica/';
+      var CARPETA_MUSICA = '';
+      var TOTAL_PISTAS = 20;
+
+      var tracks = [];
+      for (var n = 1; n <= TOTAL_PISTAS; n++) {
+        tracks.push(CARPETA_MUSICA + 'musica' + n + '.mp3');
+      }
+
+      var audio = document.getElementById('player-audio');
+      var timeEl = document.getElementById('player-current-time');
+      var durationEl = document.getElementById('player-duration');
+      var progressEl = document.getElementById('player-progress');
+      var barEl = document.getElementById('player-bar');
+      var togglePlayBtn = document.getElementById('player-toggle');
+      var togglePlayIcon = document.getElementById('player-toggle-icon');
+      var playerPrevBtn = document.getElementById('player-prev');
+      var playerNextBtn = document.getElementById('player-next');
+
+      var trackIdx = 0;
+      var wantPlay = false;      // true cuando la persona pidió reproducir (y no pausó)
+      var failsInRow = 0;        // pistas seguidas que no se pudieron cargar
+      var dragging = false;
+
+      function formatTime(sec) {
+        if (!isFinite(sec) || sec < 0) sec = 0;
+        sec = Math.floor(sec);
+        var m = Math.floor(sec / 60);
+        var s = sec % 60;
+        return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
+      }
+
+      function renderPlayer() {
+        var dur = audio.duration;
+        var hasDur = isFinite(dur) && dur > 0;
+        var cur = audio.currentTime || 0;
+        var pct = hasDur ? Math.min(100, (cur / dur) * 100) : 0;
+        if (timeEl) timeEl.textContent = formatTime(cur);
+        if (durationEl) durationEl.textContent = hasDur ? formatTime(dur) : '00:00';
+        if (progressEl) progressEl.style.width = pct + '%';
+        if (barEl) barEl.setAttribute('aria-valuenow', String(Math.round(pct)));
+        if (togglePlayIcon) togglePlayIcon.textContent = (wantPlay && !audio.paused) || (wantPlay && !audio.error) ? 'pause' : 'play_arrow';
+      }
+
+      function playAudio() {
+        var p = audio.play();
+        if (p && typeof p.catch === 'function') {
+          p.catch(function () { renderPlayer(); });   // el navegador bloqueó la reproducción o falta el archivo
+        }
+      }
+
+      function loadTrack(idx, autoplay) {
+        trackIdx = (idx % tracks.length + tracks.length) % tracks.length;
+        audio.src = tracks[trackIdx];
+        audio.load();
+        wantPlay = !!autoplay;
+        renderPlayer();
+        if (autoplay) playAudio();
+      }
+
+      if (togglePlayBtn) {
+        togglePlayBtn.addEventListener('click', function () {
+          if (wantPlay) {
+            wantPlay = false;
+            audio.pause();
+          } else {
+            wantPlay = true;
+            failsInRow = 0;
+            playAudio();
+          }
+          renderPlayer();
+        });
+      }
+
+      if (playerPrevBtn) {
+        playerPrevBtn.addEventListener('click', function () {
+          failsInRow = 0;
+          loadTrack(trackIdx - 1, wantPlay);
+        });
+      }
+
+      if (playerNextBtn) {
+        playerNextBtn.addEventListener('click', function () {
+          failsInRow = 0;
+          loadTrack(trackIdx + 1, wantPlay);
+        });
+      }
+
+      // Al terminar una canción pasa a la siguiente (y vuelve a la 1 después de la 11)
+      audio.addEventListener('ended', function () {
+        loadTrack(trackIdx + 1, true);
+      });
+
+      // Si falta un archivo, salta a la siguiente; si fallan todas, se detiene
+      audio.addEventListener('error', function () {
+        failsInRow++;
+        if (wantPlay && failsInRow < tracks.length) {
+          loadTrack(trackIdx + 1, true);
+        } else {
+          wantPlay = false;
+          renderPlayer();
+        }
+      });
+
+      audio.addEventListener('playing', function () { failsInRow = 0; renderPlayer(); });
+      audio.addEventListener('pause', renderPlayer);
+      audio.addEventListener('timeupdate', renderPlayer);
+      audio.addEventListener('loadedmetadata', renderPlayer);
+      audio.addEventListener('durationchange', renderPlayer);
+
+      // Barra de progreso: tocar o arrastrar para adelantar / retroceder
+      function seekFromPointer(e) {
+        var dur = audio.duration;
+        if (!isFinite(dur) || dur <= 0) return;
+        var r = barEl.getBoundingClientRect();
+        var pct = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width));
+        audio.currentTime = pct * dur;
+        renderPlayer();
+      }
+
+      if (barEl) {
+        barEl.addEventListener('pointerdown', function (e) {
+          dragging = true;
+          try { barEl.setPointerCapture(e.pointerId); } catch (err) {}
+          seekFromPointer(e);
+        });
+        barEl.addEventListener('pointermove', function (e) { if (dragging) seekFromPointer(e); });
+        barEl.addEventListener('pointerup', function () { dragging = false; });
+        barEl.addEventListener('pointercancel', function () { dragging = false; });
+        barEl.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') { audio.currentTime = Math.min(audio.duration || 0, audio.currentTime + 5); e.preventDefault(); }
+          if (e.key === 'ArrowLeft') { audio.currentTime = Math.max(0, audio.currentTime - 5); e.preventDefault(); }
+        });
+      }
+
+
+      // ---------- Descargar canciones ----------
+      var dlBtn = document.getElementById('download-songs-btn');
+      var dlModal = document.getElementById('download-modal');
+      var dlStatus = document.getElementById('download-modal-status');
+      var dlClose = document.getElementById('download-modal-close');
+      var dlBusy = false;
+
+      function songExists(url) {
+        return new Promise(function (resolve) {
+          var a = new Audio();
+          var done = false;
+          function finish(ok) { if (done) return; done = true; a.src = ''; resolve(ok); }
+          a.preload = 'metadata';
+          a.addEventListener('loadedmetadata', function () { finish(true); });
+          a.addEventListener('error', function () { finish(false); });
+          setTimeout(function () { finish(false); }, 6000);
+          a.src = url;
+        });
+      }
+
+      function triggerDownload(url) {
+        var link = document.createElement('a');
+        link.href = url;
+        link.download = url.split('/').pop();
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+      }
+
+      function closeDownloadModal() { if (dlModal) dlModal.hidden = true; }
+
+      if (dlBtn && dlModal) {
+        dlBtn.addEventListener('click', function () {
+          dlModal.hidden = false;
+          if (dlClose) dlClose.focus();
+          if (dlBusy) return;
+          dlBusy = true;
+          dlStatus.textContent = 'Preparando tus canciones…';
+
+          Promise.all(tracks.map(songExists)).then(function (found) {
+            var available = tracks.filter(function (t, i) { return found[i]; });
+            if (available.length === 0) {
+              dlStatus.textContent = 'No encontré las canciones. Revisa que los archivos musica1.mp3, musica2.mp3… estén junto al HTML.';
+              dlBusy = false;
+              return;
+            }
+            dlStatus.textContent = 'Descargando ' + available.length + ' canciones…';
+            available.forEach(function (url, i) {
+              setTimeout(function () {
+                triggerDownload(url);
+                if (i === available.length - 1) {
+                  dlStatus.textContent = '¡Listo! Tus canciones se están descargando.';
+                  dlBusy = false;
+                }
+              }, i * 600);
+            });
+          });
+        });
+
+        if (dlClose) dlClose.addEventListener('click', closeDownloadModal);
+        dlModal.addEventListener('click', function (e) { if (e.target === dlModal) closeDownloadModal(); });
+        document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeDownloadModal(); });
+      }
+
+      loadTrack(0, false);
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var gifts = Array.prototype.slice.call(document.querySelectorAll('[data-gift]'));
+      var countEl = document.getElementById('gift-count');
+      function updateCount() {
+        var n = gifts.filter(function (g) { return g.classList.contains('open'); }).length;
+        if (countEl) countEl.textContent = n + ' / ' + gifts.length + ' abiertas';
+      }
+      function openGift(g) {
+        if (g.classList.contains('open')) return;
+        g.classList.add('open'); g.setAttribute('aria-label', 'Regalo abierto'); updateCount();
+      }
+      gifts.forEach(function (g) {
+        g.addEventListener('click', function () { openGift(g); });
+        g.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openGift(g); } });
+      });
+      var all = document.getElementById('gift-open-all');
+      if (all) all.addEventListener('click', function () {
+        gifts.forEach(function (g, i) { setTimeout(function () { openGift(g); }, i * 140); });
+      });
+
+      // Mensaje de voz
+      var v = document.getElementById('voice-audio'), btn = document.getElementById('voice-toggle'),
+          icon = document.getElementById('voice-icon'), bar = document.getElementById('voice-bar'),
+          prog = document.getElementById('voice-progress'), tEl = document.getElementById('voice-time'),
+          dEl = document.getElementById('voice-duration'), hint = document.getElementById('voice-hint');
+      function fmt(x) { x = isFinite(x) && x > 0 ? Math.floor(x) : 0; var m = Math.floor(x / 60), s = x % 60; return (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; }
+      function render() {
+        var d = v.duration, ok = isFinite(d) && d > 0, pct = ok ? Math.min(100, v.currentTime / d * 100) : 0;
+        tEl.textContent = fmt(v.currentTime); dEl.textContent = ok ? fmt(d) : '00:00';
+        prog.style.width = pct + '%'; bar.setAttribute('aria-valuenow', Math.round(pct));
+        icon.textContent = v.paused ? 'play_arrow' : 'pause';
+      }
+      btn.addEventListener('click', function () {
+        if (v.paused) {
+          var music = document.getElementById('player-audio');
+          if (music && !music.paused) document.getElementById('player-toggle').click();
+          var p = v.play(); if (p && p.catch) p.catch(function () { hint.hidden = false; });
+        } else { v.pause(); }
+        render();
+      });
+      ['timeupdate', 'loadedmetadata', 'durationchange', 'play', 'pause', 'ended'].forEach(function (ev) { v.addEventListener(ev, render); });
+      var last = v.querySelector('source:last-of-type');
+      if (last) last.addEventListener('error', function () { hint.hidden = false; });
+      var drag = false;
+      function seek(e) {
+        if (!isFinite(v.duration) || v.duration <= 0) return;
+        var r = bar.getBoundingClientRect();
+        v.currentTime = Math.min(1, Math.max(0, (e.clientX - r.left) / r.width)) * v.duration; render();
+      }
+      bar.addEventListener('pointerdown', function (e) { drag = true; try { bar.setPointerCapture(e.pointerId); } catch (x) {} seek(e); });
+      bar.addEventListener('pointermove', function (e) { if (drag) seek(e); });
+      bar.addEventListener('pointerup', function () { drag = false; });
+      bar.addEventListener('pointercancel', function () { drag = false; });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var links = Array.prototype.slice.call(document.querySelectorAll('.nav-link'));
+      var nav = document.querySelector('.nav-pill');
+      var map = { inicio: '#inicio', foto: '#recuerdos', recuerdos: '#recuerdos', carta: '#carta', musica: '#musica', mensaje: '#mensaje' };
+      function setActive(h) {
+        links.forEach(function (l) {
+          var on = l.getAttribute('href') === h;
+          l.classList.toggle('is-active', on);
+          if (on && nav && nav.scrollWidth > nav.clientWidth) {
+            nav.scrollTo({ left: l.offsetLeft - nav.clientWidth / 2 + l.offsetWidth / 2, behavior: 'smooth' });
+          }
+        });
+      }
+      if (!('IntersectionObserver' in window)) return;
+      var io = new IntersectionObserver(function (es) {
+        es.forEach(function (e) { if (e.isIntersecting && map[e.target.id]) setActive(map[e.target.id]); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      Object.keys(map).forEach(function (id) { var el = document.getElementById(id); if (el) io.observe(el); });
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      var colors = ['#5B0F26', '#D62839', '#F08CA3', '#F7B6C6', '#FFD1DB', '#E5384B'];
+      function rnd(a, b) { return a + Math.random() * (b - a); }
+      function pick(arr) { return arr[Math.floor(Math.random() * arr.length)]; }
+
+      // Corazones flotando de fondo
+      var bg = document.getElementById('hearts-bg');
+      if (bg && !reduce) {
+        var shapes = ['\u2665', '\u2665', '\u2665', '\u2726'];
+        for (var i = 0; i < 16; i++) {
+          var h = document.createElement('span');
+          h.className = 'bg-heart';
+          h.textContent = pick(shapes);
+          h.style.left = rnd(2, 96) + 'vw';
+          h.style.fontSize = rnd(14, 34) + 'px';
+          h.style.color = pick(colors);
+          h.style.setProperty('--o', rnd(.18, .4).toFixed(2));
+          h.style.setProperty('--sway', rnd(-40, 40).toFixed(0) + 'px');
+          h.style.animationDuration = rnd(14, 28).toFixed(1) + 's';
+          h.style.animationDelay = (-rnd(0, 26)).toFixed(1) + 's';
+          bg.appendChild(h);
+        }
+      }
+
+      // Lluvia suave de corazones y petalos al abrir la pagina
+      var fx = document.getElementById('fx-layer');
+      if (fx && !reduce) {
+        var pieces = ['\u2665', '\u2665', '\u2740', '\u2726'];
+        for (var j = 0; j < 36; j++) {
+          var p = document.createElement('span');
+          p.className = 'fall-piece';
+          p.textContent = pick(pieces);
+          p.style.left = rnd(0, 100) + 'vw';
+          p.style.fontSize = rnd(12, 26) + 'px';
+          p.style.color = pick(colors);
+          p.style.setProperty('--drift', rnd(-60, 60).toFixed(0) + 'px');
+          p.style.setProperty('--spin', rnd(-540, 540).toFixed(0) + 'deg');
+          p.style.animationDuration = rnd(4, 7.5).toFixed(1) + 's';
+          p.style.animationDelay = rnd(0, 2.2).toFixed(1) + 's';
+          fx.appendChild(p);
+          (function (el) { setTimeout(function () { el.remove(); }, 11000); })(p);
+        }
+      }
+
+      // Corazoncitos al tocar o hacer clic
+      if (!reduce) {
+        document.addEventListener('click', function (e) {
+          if (!e.isTrusted) return;
+          for (var k = 0; k < 5; k++) {
+            var c = document.createElement('span');
+            c.className = 'click-heart';
+            c.textContent = '\u2665';
+            c.style.left = e.clientX + 'px';
+            c.style.top = e.clientY + 'px';
+            c.style.fontSize = rnd(14, 26) + 'px';
+            c.style.color = pick(colors);
+            c.style.setProperty('--dx', rnd(-45, 45).toFixed(0) + 'px');
+            c.style.setProperty('--rot', rnd(-30, 30).toFixed(0) + 'deg');
+            c.style.animationDelay = (k * 0.05) + 's';
+            document.body.appendChild(c);
+            (function (el) { setTimeout(function () { el.remove(); }, 1400); })(c);
+          }
+        });
+      }
+
+      // Aparicion suave al hacer scroll
+      var targets = document.querySelectorAll('main > section:not(#inicio), footer');
+      if ('IntersectionObserver' in window && !reduce) {
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (en) {
+            if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+          });
+        }, { threshold: 0, rootMargin: '0px 0px -6% 0px' });
+        targets.forEach(function (t) { t.classList.add('reveal'); io.observe(t); });
+      }
+
+      // Corazon del pie de pagina latiendo
+      var fh = document.querySelector('footer .material-symbols-outlined');
+      if (fh) fh.classList.add('beat');
+    })();
+  </script>
+
+  <script>
+    (function () {
+      var root = document.documentElement, b = document.getElementById('theme-toggle'), ic = document.getElementById('theme-icon');
+      function sync() {
+        var d = root.classList.contains('dark');
+        ic.textContent = d ? 'light_mode' : 'dark_mode';
+        b.setAttribute('aria-pressed', d ? 'true' : 'false');
+        b.setAttribute('aria-label', d ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+      }
+      b.addEventListener('click', function () {
+        root.classList.toggle('dark');
+        sync();
+      });
+      sync();
+    })();
+  </script>
+</body></html>
